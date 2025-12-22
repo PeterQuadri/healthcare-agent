@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthGuard AI - Hospital Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="background-gradient"></div>
+
+  <div class="container">
+    <header>
+      <div class="logo">
+        <span class="icon">⚕️</span>
+        <h1>HealthGuard <span class="highlight">AI</span></h1>
+      </div>
+      <p>Advanced Patient Monitoring & Care System</p>
+    </header>
+
+    <main>
+      <div class="glass-card">
+        <div class="card-header">
+          <h2>Patient Registration</h2>
+          <p>Register new patient for WhatsApp AI Monitoring</p>
+        </div>
+
+        <form id="registrationForm">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Ex: John Doe" required>
+          </div>
+
+          <div class="row">
+            <div class="form-group">
+              <label for="age">Age</label>
+              <input type="number" id="age" name="age" placeholder="35" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1234567890" required>
+              <small class="hint">With country code (e.g. +1...)</small>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="sickness">Condition / Sickness</label>
+            <input type="text" id="sickness" name="sickness" placeholder="Ex: Flu, Hypertension" required>
+          </div>
+
+          <div class="form-group">
+            <label for="medications">Current Medications</label>
+            <textarea id="medications" name="medications" placeholder="List current medications..." rows="3"></textarea>
+          </div>
+
+          <button type="submit" id="submitBtn">
+            <span class="btn-text">Register Patient</span>
+            <div class="loader" id="loader"></div>
+          </button>
+        </form>
+
+        <div id="messageArea" class="message-area hidden"></div>
+      </div>
+    </main>
+
+    <footer>
+      <p>Powered by Llama 3 & Twilio</p>
+      <div style="margin-top: 10px;">
+        <a href="/login" style="color: var(--text-light); text-decoration: none; font-size: 0.8rem;">Staff Login</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

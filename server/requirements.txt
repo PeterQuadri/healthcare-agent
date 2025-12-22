@@ -1,0 +1,8 @@
+flask
+python-dotenv
+twilio
+groq
+supabase
+flask-cors
+pyngrok
+gunicorn

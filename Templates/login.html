@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - HealthGuard AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-gradient"></div>
+    
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="icon">⚕️</span>
+                <h1>HealthGuard <span class="highlight">Admin</span></h1>
+            </div>
+            <p>Staff Access Only</p>
+        </header>
+
+        <main>
+            <div class="glass-card">
+                <div class="card-header">
+                    <h2>Hospital Login</h2>
+                    <p>Enter your credentials to access patient data</p>
+                </div>
+
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" placeholder="admin" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="••••••" required>
+                    </div>
+
+                    <button type="submit" id="loginBtn">
+                        <span class="btn-text">Login to Dashboard</span>
+                        <div class="loader"></div>
+                    </button>
+                </form>
+
+                <div id="messageArea" class="message-area hidden"></div>
+                
+                <div style="text-align: center; margin-top: 15px;">
+                    <a href="/" style="color: var(--accent); text-decoration: none; font-size: 0.9rem;">← Back to Registration</a>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

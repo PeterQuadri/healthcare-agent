@@ -1,0 +1,466 @@
+{
+  "diseases": [
+    {
+      "name": "Malaria",
+      "severity": "high",
+      "common_symptoms": [
+        "high fever",
+        "chills",
+        "sweating",
+        "headache",
+        "body aches",
+        "muscle pain",
+        "fatigue",
+        "nausea",
+        "vomiting"
+      ],
+      "severe_symptoms": [
+        "confusion",
+        "seizures",
+        "difficulty breathing",
+        "dark or bloody urine",
+        "jaundice (yellow skin)",
+        "severe anemia",
+        "extreme weakness"
+      ],
+      "keywords": ["fever malaria", "shivering", "cold then hot", "sweating night"]
+    },
+    {
+      "name": "Typhoid Fever",
+      "severity": "high",
+      "common_symptoms": [
+        "prolonged fever (103-104°F)",
+        "weakness",
+        "stomach pain",
+        "headache",
+        "loss of appetite",
+        "constipation or diarrhea",
+        "rose-colored spots on chest"
+      ],
+      "severe_symptoms": [
+        "intestinal bleeding",
+        "intestinal perforation",
+        "confusion",
+        "delirium"
+      ],
+      "keywords": ["sustained fever", "belly pain", "weak body", "no appetite"]
+    },
+    {
+      "name": "Hypertension (High Blood Pressure)",
+      "severity": "medium",
+      "common_symptoms": [
+        "headaches",
+        "dizziness",
+        "blurred vision",
+        "chest pain",
+        "shortness of breath",
+        "nosebleeds",
+        "fatigue"
+      ],
+      "severe_symptoms": [
+        "severe headache",
+        "chest pain",
+        "difficulty breathing",
+        "irregular heartbeat",
+        "blood in urine",
+        "pounding in chest/neck/ears"
+      ],
+      "keywords": ["high bp", "head pain", "dizzy", "chest tight"]
+    },
+    {
+      "name": "Diabetes",
+      "severity": "medium",
+      "common_symptoms": [
+        "increased thirst",
+        "frequent urination",
+        "extreme hunger",
+        "unexplained weight loss",
+        "fatigue",
+        "blurred vision",
+        "slow-healing sores",
+        "frequent infections"
+      ],
+      "severe_symptoms": [
+        "fruity-smelling breath",
+        "nausea and vomiting",
+        "confusion",
+        "unconsciousness",
+        "rapid breathing"
+      ],
+      "keywords": ["sugar high", "urinating often", "very thirsty", "always hungry"]
+    },
+    {
+      "name": "Tuberculosis (TB)",
+      "severity": "high",
+      "common_symptoms": [
+        "persistent cough (3+ weeks)",
+        "coughing up blood",
+        "chest pain",
+        "fatigue",
+        "weight loss",
+        "loss of appetite",
+        "fever",
+        "night sweats",
+        "chills"
+      ],
+      "severe_symptoms": [
+        "coughing up large amounts of blood",
+        "severe chest pain",
+        "difficulty breathing"
+      ],
+      "keywords": ["long cough", "blood in spit", "weight loss", "night sweat"]
+    },
+    {
+      "name": "Cholera",
+      "severity": "critical",
+      "common_symptoms": [
+        "severe watery diarrhea",
+        "vomiting",
+        "rapid heart rate",
+        "loss of skin elasticity",
+        "dry mucous membranes",
+        "low blood pressure",
+        "thirst",
+        "muscle cramps"
+      ],
+      "severe_symptoms": [
+        "severe dehydration",
+        "shock",
+        "kidney failure",
+        "confusion",
+        "seizures"
+      ],
+      "keywords": ["watery stool", "rice water stool", "severe diarrhea", "vomiting purging"]
+    },
+    {
+      "name": "HIV/AIDS",
+      "severity": "critical",
+      "common_symptoms": [
+        "fever",
+        "sore throat",
+        "rash",
+        "swollen lymph nodes",
+        "fatigue",
+        "muscle aches",
+        "night sweats",
+        "mouth ulcers"
+      ],
+      "severe_symptoms": [
+        "rapid weight loss",
+        "recurring fever",
+        "extreme fatigue",
+        "prolonged swollen lymph nodes",
+        "diarrhea lasting more than a week",
+        "pneumonia",
+        "memory loss"
+      ],
+      "keywords": ["persistent fever", "swollen glands", "unexplained weight loss"]
+    },
+    {
+      "name": "Pneumonia",
+      "severity": "high",
+      "common_symptoms": [
+        "cough with phlegm",
+        "fever",
+        "chills",
+        "difficulty breathing",
+        "chest pain when breathing",
+        "fatigue",
+        "nausea",
+        "vomiting"
+      ],
+      "severe_symptoms": [
+        "high fever (over 102°F)",
+        "severe difficulty breathing",
+        "bluish lips or nails",
+        "confusion",
+        "rapid breathing"
+      ],
+      "keywords": ["chest pain breathing", "coughing mucus", "breathing hard"]
+    },
+    {
+      "name": "Asthma",
+      "severity": "medium",
+      "common_symptoms": [
+        "shortness of breath",
+        "chest tightness",
+        "wheezing",
+        "coughing (especially at night)",
+        "difficulty sleeping due to breathing problems"
+      ],
+      "severe_symptoms": [
+        "severe shortness of breath",
+        "rapid breathing",
+        "bluish face or lips",
+        "severe wheezing",
+        "inability to speak full sentences"
+      ],
+      "keywords": ["breathing difficulty", "wheezing", "chest tight", "cannot breathe"]
+    },
+    {
+      "name": "Gastroenteritis (Stomach Flu)",
+      "severity": "low",
+      "common_symptoms": [
+        "diarrhea",
+        "nausea",
+        "vomiting",
+        "stomach cramps",
+        "fever",
+        "headache",
+        "loss of appetite"
+      ],
+      "severe_symptoms": [
+        "blood in vomit or stool",
+        "severe dehydration",
+        "high fever (over 104°F)",
+        "severe abdominal pain",
+        "diarrhea lasting more than 3 days"
+      ],
+      "keywords": ["stomach pain", "running stomach", "vomiting", "diarrhea"]
+    },
+    {
+      "name": "Hepatitis B",
+      "severity": "high",
+      "common_symptoms": [
+        "fatigue",
+        "loss of appetite",
+        "nausea",
+        "vomiting",
+        "abdominal pain",
+        "dark urine",
+        "jaundice (yellow skin/eyes)",
+        "joint pain"
+      ],
+      "severe_symptoms": [
+        "severe jaundice",
+        "confusion",
+        "swelling in abdomen",
+        "bleeding easily"
+      ],
+      "keywords": ["yellow eyes", "yellow skin", "dark urine", "liver pain"]
+    },
+    {
+      "name": "Dengue Fever",
+      "severity": "high",
+      "common_symptoms": [
+        "sudden high fever",
+        "severe headache",
+        "pain behind eyes",
+        "joint and muscle pain",
+        "rash",
+        "mild bleeding (nose/gums)",
+        "nausea",
+        "vomiting"
+      ],
+      "severe_symptoms": [
+        "severe abdominal pain",
+        "persistent vomiting",
+        "bleeding from nose/gums",
+        "blood in vomit or stool",
+        "difficulty breathing",
+        "cold/clammy skin"
+      ],
+      "keywords": ["break bone fever", "eye pain", "high fever rash"]
+    },
+    {
+      "name": "Meningitis",
+      "severity": "critical",
+      "common_symptoms": [
+        "sudden high fever",
+        "stiff neck",
+        "severe headache",
+        "nausea",
+        "vomiting",
+        "confusion",
+        "sensitivity to light",
+        "skin rash"
+      ],
+      "severe_symptoms": [
+        "seizures",
+        "severe confusion",
+        "inability to wake up",
+        "rapid breathing",
+        "severe rash"
+      ],
+      "keywords": ["stiff neck", "severe headache", "cannot bend neck", "light hurts eyes"]
+    },
+    {
+      "name": "Urinary Tract Infection (UTI)",
+      "severity": "low",
+      "common_symptoms": [
+        "burning sensation when urinating",
+        "frequent urge to urinate",
+        "cloudy urine",
+        "strong-smelling urine",
+        "pelvic pain",
+        "blood in urine"
+      ],
+      "severe_symptoms": [
+        "high fever",
+        "chills",
+        "back pain",
+        "nausea",
+        "vomiting"
+      ],
+      "keywords": ["painful urination", "burning pee", "blood in urine", "frequent urination"]
+    },
+    {
+      "name": "Migraine",
+      "severity": "low",
+      "common_symptoms": [
+        "throbbing headache (usually one side)",
+        "nausea",
+        "vomiting",
+        "sensitivity to light",
+        "sensitivity to sound",
+        "visual disturbances (aura)",
+        "dizziness"
+      ],
+      "severe_symptoms": [
+        "severe head pain lasting days",
+        "confusion",
+        "slurred speech",
+        "weakness",
+        "vision loss"
+      ],
+      "keywords": ["one sided headache", "pounding head", "light hurts", "seeing spots"]
+    },
+    {
+      "name": "Stroke",
+      "severity": "critical",
+      "common_symptoms": [
+        "sudden numbness (face/arm/leg)",
+        "confusion",
+        "trouble speaking",
+        "difficulty understanding speech",
+        "vision problems",
+        "difficulty walking",
+        "loss of balance",
+        "severe headache"
+      ],
+      "severe_symptoms": [
+        "paralysis",
+        "severe confusion",
+        "inability to speak",
+        "loss of consciousness"
+      ],
+      "keywords": ["face drooping", "arm weakness", "speech difficulty", "sudden numbness"]
+    },
+    {
+      "name": "Heart Attack",
+      "severity": "critical",
+      "common_symptoms": [
+        "chest pain or pressure",
+        "pain in arms/back/neck/jaw",
+        "shortness of breath",
+        "cold sweat",
+        "nausea",
+        "lightheadedness",
+        "fatigue"
+      ],
+      "severe_symptoms": [
+        "severe chest pain",
+        "crushing pressure in chest",
+        "loss of consciousness",
+        "severe difficulty breathing"
+      ],
+      "keywords": ["chest pain", "heart pain", "arm pain radiating", "crushing chest"]
+    },
+    {
+      "name": "Appendicitis",
+      "severity": "high",
+      "common_symptoms": [
+        "sudden pain near navel",
+        "pain moving to lower right abdomen",
+        "pain worsens with movement",
+        "nausea",
+        "vomiting",
+        "loss of appetite",
+        "low fever",
+        "constipation or diarrhea"
+      ],
+      "severe_symptoms": [
+        "severe abdominal pain",
+        "high fever",
+        "swollen abdomen",
+        "inability to pass gas"
+      ],
+      "keywords": ["right side pain", "belly pain lower right", "appendix pain"]
+    },
+    {
+      "name": "COVID-19",
+      "severity": "medium",
+      "common_symptoms": [
+        "fever",
+        "dry cough",
+        "fatigue",
+        "loss of taste or smell",
+        "sore throat",
+        "headache",
+        "body aches",
+        "shortness of breath"
+      ],
+      "severe_symptoms": [
+        "severe difficulty breathing",
+        "chest pain/pressure",
+        "confusion",
+        "bluish lips or face",
+        "inability to wake up"
+      ],
+      "keywords": ["covid symptoms", "lost smell", "lost taste", "dry cough fever"]
+    },
+    {
+      "name": "Anemia",
+      "severity": "low",
+      "common_symptoms": [
+        "fatigue",
+        "weakness",
+        "pale skin",
+        "shortness of breath",
+        "dizziness",
+        "cold hands and feet",
+        "headaches",
+        "fast heartbeat"
+      ],
+      "severe_symptoms": [
+        "severe weakness",
+        "chest pain",
+        "irregular heartbeat",
+        "fainting"
+      ],
+      "keywords": ["always tired", "pale skin", "weak body", "breathless easily"]
+    }
+  ],
+  
+  "emergency_keywords": [
+    "chest pain",
+    "cannot breathe",
+    "difficulty breathing",
+    "severe bleeding",
+    "unconscious",
+    "seizure",
+    "stroke symptoms",
+    "heart attack",
+    "suicide thoughts",
+    "severe head injury",
+    "choking",
+    "severe burn",
+    "poisoning",
+    "severe allergic reaction",
+    "broken bone visible"
+  ],
+  
+  "medication_adherence_phrases": [
+    "did you take your medication",
+    "have you taken your pills",
+    "time for your medication",
+    "remember to take",
+    "don't forget your medicine"
+  ],
+  
+  "symptom_severity_indicators": {
+    "mild": ["slight", "a little", "mild", "minor", "small"],
+    "moderate": ["moderate", "noticeable", "uncomfortable", "bothering me"],
+    "severe": ["severe", "extreme", "unbearable", "very bad", "intense", "cannot handle"]
+  }
+}
