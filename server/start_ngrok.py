@@ -8,8 +8,10 @@ def main():
     if len(sys.argv) > 1:
         token = sys.argv[1]
     else:
-        # Hardcoded for convenience if not passed
-        token = "36qCJ7gacpnLufOBAgsgAHjdFNt_3AdN284h4rUGVb9tw9yv3"
+        # Read from the environment (.env) instead of hardcoding it
+        from dotenv import load_dotenv
+        load_dotenv()
+        token = os.getenv("NGROK_AUTHTOKEN")
     
     if token:
         print(f"Setting authtoken...")
